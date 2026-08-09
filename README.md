@@ -1,75 +1,56 @@
-# React + TypeScript + Vite
+# Дизайн и фронтенд-разработка
+## 1. Участие в концепции решения
+- Активно участвовала в мозговых штурмах и обсуждении механик проекта.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+- Вместе с командой выбирала лучшие идеи по геймификации и взаимодействию с питомцем.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. Дизайн пользовательского интерфейса (UI/UX)
+- Разработала полный дизайн-концепт приложения с нуля, используя Google Stitch для прототипирования и создания макетов.
 
-## React Compiler
+- Интегрировала официальный дизайн-систему Авито из Figma, чтобы сохранить единый стиль с экосистемой компании.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Адаптировала и доработала визуальный язык: кастомизировала цвета, типографику, отступы и компоненты под бренд Авито, сохраняя при этом уникальность нашего продукта.
 
-## Expanding the ESLint configuration
+- Разработала собственные иконки и векторные элементы с помощью Google Stitch.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+**Дизайн интерфейса можно посмотреть на вкладке "Интерфейс" [здесь](https://www.figma.com/design/WbUwuWRyaqfPmpRiAcwfrr/%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD?node-id=57-5780&t=A9UCHeMNrnL98QSg-1)**
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 3. Разработка персонажа (Tamagochi K1-T4)
+- Создала дизайн главного героя — цифрового питомца на графическом планшете (ручная отрисовка).
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- Проработала все стадии взросления для реализации системы прогресса:
+  - Яйцо — начальная стадия
+  - Ребёнок — первый уровень эволюции
+  - Подросток — промежуточная стадия
+  - Взрослый питомец — финальный вид с уникальным дизайном
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+**Дизайн питомца можно посмотреть на вкладке "Этапы развития Киты" [здесь](https://www.figma.com/design/WbUwuWRyaqfPmpRiAcwfrr/%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD?node-id=57-5780&t=A9UCHeMNrnL98QSg-1)**
 
-```
+## 4. Фронтенд-разработка
+- Сверстала все страницы по собственному дизайну с нуля, используя:
+  - React + TypeScript
+  - Vite (сборка)
+  - БЭМ-методологию для организации CSS-классов
+- Реализовала полную маршрутизацию
+- Настроила единый сайдбар для всех внутренних страниц
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Скриншоты
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+![Главный экран](./screenshots/dashboard.png)
+*Главная страница с питомцем*
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+![Логин](./screenshots/login.png)
+*Страница входа*
 
-```
+![Задания](./screenshots/tasks.png)
+*Список заданий*
+
+![Награды](./screenshots/rewards.png)
+*Список наград*
+
+![Лидерборд](./screenshots/leaderboard.png)
+*Лидерборд*
+
+![Кита](./screenshots/evolution.png)
+*Этапы развития Киты*
